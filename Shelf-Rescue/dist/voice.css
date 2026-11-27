@@ -1,0 +1,222 @@
+.sv-dialog {
+  width: min(38rem, calc(100vw - 2rem));
+}
+.sv-body {
+  display: grid;
+  gap: 1rem;
+}
+.sv-dialog [hidden] {
+  display: none;
+}
+.sv-voice {
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem;
+  border: 1px solid #d8e4d2;
+  border-radius: 0.9rem;
+  background: #f3f7ed;
+}
+.sv-voice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+.sv-service-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #415d4a;
+  font-size: 0.875rem;
+}
+.sv-service-select {
+  appearance: none;
+  min-height: 2.35rem;
+  border: 1px solid #b6c7b3;
+  border-radius: 0.55rem;
+  padding: 0.35rem 1.75rem 0.35rem 0.6rem;
+  background: white
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m2 2 4 4 4-4' stroke='%2338503c' stroke-width='1.5' fill='none'/%3E%3C/svg%3E")
+    right 0.5rem center / 0.75rem 0.5rem no-repeat;
+  color: #244533;
+  font: inherit;
+  cursor: pointer;
+}
+.sv-mic,
+.sv-replay {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.sv-mic {
+  justify-self: start;
+  min-height: 2.7rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid #163f30;
+  border-radius: 0.65rem;
+  color: #fff;
+  background: #163f30;
+  font-size: 0.96rem;
+  font-weight: 650;
+}
+.sv-mic:hover,
+.sv-send:hover {
+  background: #255a40;
+}
+.sv-mic[aria-pressed="true"] {
+  color: #19392d;
+  background: #ddf39f;
+  border-color: #709453;
+}
+.sv-mic:disabled,
+.sv-send:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+.sv-mic svg,
+.sv-replay svg {
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+}
+.sv-privacy {
+  margin: 0;
+  color: #526557;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.sv-field-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #254335;
+  font-size: 0.94rem;
+  font-weight: 650;
+}
+.sv-form {
+  margin: 0;
+}
+.sv-input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+.sv-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.8rem;
+  background: #fff;
+  border: 1px solid #a9bbaa;
+  border-radius: 0.64rem;
+  color: #15392a;
+  font: inherit;
+  font-size: 1rem;
+}
+.sv-input::placeholder {
+  color: #647568;
+}
+.sv-send {
+  min-height: 2.75rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid #173f32;
+  border-radius: 0.64rem;
+  color: #fff;
+  background: #173f32;
+  font-size: 0.94rem;
+  font-weight: 650;
+}
+.sv-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: -0.35rem;
+}
+.sv-example {
+  border: 1px solid #d5ded2;
+  border-radius: 1rem;
+  padding: 0.3rem 0.66rem;
+  color: #385a43;
+  background: white;
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+.sv-example:hover,
+.sv-replay:hover {
+  background: #eef5e9;
+  border-color: #a0b99c;
+}
+.sv-preference {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  color: #344e40;
+  font-size: 0.94rem;
+  cursor: pointer;
+}
+.sv-preference input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #244c37;
+  margin: 0;
+}
+.sv-status {
+  margin: -0.2rem 0 0;
+  padding: 0.55rem 0.75rem;
+  background: #f1f5ee;
+  border-radius: 0.5rem;
+  color: #3c5846;
+  font-size: 0.9rem;
+}
+.sv-status.sv-error {
+  color: #863b26;
+  background: #fff2ec;
+}
+.sv-reply {
+  border: 1px solid #cfddc8;
+  border-radius: 0.8rem;
+  padding: 1rem;
+  background: #f5f8ef;
+}
+.sv-reply-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.sv-reply h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #204633;
+}
+.sv-replay {
+  background: #fff;
+  border: 1px solid #cfdbca;
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.875rem;
+  color: #284c35;
+  font-weight: 600;
+}
+.sv-answer {
+  margin: 0.6rem 0 0;
+  color: #213e2c;
+  line-height: 1.6;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 450px) {
+  .sv-dialog {
+    width: calc(100vw - 1.25rem);
+  }
+  .sv-body {
+    gap: 0.85rem;
+  }
+  .sv-voice,
+  .sv-reply {
+    padding: 0.8rem;
+  }
+}
